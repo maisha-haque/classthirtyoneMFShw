@@ -1,0 +1,286 @@
+body{background-color: #ffdce9}
+h2,h3,h4,h6{
+    margin: 0;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+}
+
+.loginbox{
+    height: 630px;
+    width: 315px;
+    background: white;
+    margin: 40px 0;
+    border-radius: 20px;
+    position: relative;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.153);
+}
+.toppart{
+    height: 180px;
+    width: 315px;
+    background: rgb(255, 6, 172);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 55px;
+    border-bottom-right-radius: 55px;
+    position: absolute;
+
+}
+.circle{
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    background: white;
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 129px;
+    text-align: center;
+    font-size: 40px;
+}
+h4{
+    color: white;
+    font-weight: 600;
+    margin-left: 116px;
+    margin-top: 85px;
+    font-size: 25px;
+
+}
+h6{
+    color: rgba(0, 0, 0, 0.448);
+    font-weight: 400;
+    margin-top: 5px;
+    margin-left: 108px;
+    font-size: 15px;
+
+}
+.num{
+    margin-top: 228px;
+    margin-left: 25px;
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.986);
+}
+
+.mobileinput{
+     margin-left: 15px;
+     margin-top: 3px;
+     height: 45px;
+     width: 262px;
+     border: 1px solid rgb(234, 5, 150);
+     background: rgb(240, 240, 240);
+     border-radius: 10px;
+     padding: 0 10px;
+}
+.pin{
+    margin-top: 25px;
+    margin-left: 25px;
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.723);
+}
+.passinput{
+     margin-left: 15px;
+     margin-top: 3px;
+     height: 45px;
+     width: 262px;
+     border: 1px solid rgb(234, 5, 150);
+     background: rgb(240, 240, 240);
+     border-radius: 10px;
+     padding: 0 10px;
+
+}
+.enterbtn{
+    padding: 14px 124px;
+    background: rgb(255, 2, 171);
+    border-radius: 10px;
+    margin-top: 15px;
+    margin-left: 15px;
+    border: none;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+}
+.enterbtn:hover{
+    padding: 11px 124px;
+    background: white;
+    border: 3px solid deeppink;
+    color: deeppink;
+}
+.info{
+    text-align: center;
+    background: rgb(254, 253, 253);
+    padding: 10px 0;
+    width: 280px;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 15px;
+    color: red;
+    font-weight: 600;
+    border: 3px solid red;
+
+}
+
+/* second box */
+
+.dashboard{
+    height: 630px;
+    width: 315px;
+    background: white;
+    margin: 40px 0;
+    border-radius: 20px;
+    position: relative;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.153);
+    display: none;
+}
+.secondtoppart{
+    height: 280px;
+    width: 315px;
+    background: rgb(255, 6, 172);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    position: absolute;
+}
+h2{
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    margin-left: 25px;
+    margin-top: 30px;
+}
+.flexy{
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+.name{
+    margin-top: 5px;
+    color: white;
+    margin-left: 30px;
+    font-style: italic;
+    font-size: 25px;
+}
+.circlee{
+    height: 55px;
+    width: 55px;
+    border-radius: 50px;
+    background: white;
+    position: absolute;
+    margin-top: 5px;
+    margin-left: 239px;
+    text-align: center;
+    font-size: 35px;
+}
+.whitebox{
+    padding:12px 10px;
+    height: 90px;
+    width: 260px;
+    background: white;
+    margin:33px 18px ;
+    border-radius: 20px;
+}
+.bln{
+    color: grey;
+    font-size: 15px;
+    font-weight: 400;
+}
+.flexi{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 10px;
+}
+.symbol{
+    color: deeppink;
+    font-weight: 500;
+    font-size: 35px;
+}
+.numb{
+    color: deeppink;
+    font-weight: 500;
+    font-size: 35px;
+}
+.togbtn{
+    padding: 14px 124px;
+    background: rgb(255, 2, 171);
+    border-radius: 20px;
+    margin-top: 290px;
+    margin-left: 20px;
+    border: none;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+}
+.togbtn:hover{
+    padding: 11px 124px;
+    background: white;
+    border: 3px solid deeppink;
+    color: deeppink;
+}
+.addminput{
+    margin-left: 45px;
+     margin-top: 15px;
+     height: 45px;
+     width: 210px;
+     border: 1px solid rgb(234, 5, 150);
+     background: rgb(244, 228, 240);
+     border-radius: 10px;
+     padding: 0 10px; 
+     text-align: center;
+     display: none;
+}
+.addmbtn{
+    padding: 14px 65px;
+    background: rgb(255, 2, 171);
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-left: 55px;
+    border: none;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    display: none;
+}
+.addmbtn:hover{
+    padding: 11px 65px;
+    background: white;
+    border: 3px solid deeppink;
+    color: deeppink;
+}
+.coutinput{
+     margin-left: 45px;
+     margin-top: 15px;
+     height: 45px;
+     width: 210px;
+     border: 1px solid rgb(234, 5, 150);
+     background: rgb(244, 228, 240);
+     border-radius: 10px;
+     padding: 0 10px; 
+     text-align: center;
+     display: none;
+}
+
+.coutbtn{
+    padding: 14px 75px;
+    background: rgb(255, 2, 171);
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-left: 50px;
+    border: none;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    display: none;
+}
+.coutbtn:hover{
+    padding: 11px 75px;
+    background: white;
+    border: 3px solid deeppink;
+    color: deeppink;
+}
